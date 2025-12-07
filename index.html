@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Muniz - Currículo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 50px 60px 40px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-item::before {
+            content: "●";
+            color: #a8b3ff;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            padding: 50px 60px;
+        }
+
+        .section {
+            margin-bottom: 45px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .about {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #555;
+            text-align: justify;
+        }
+
+        .experience-item {
+            margin-bottom: 35px;
+        }
+
+        .job-header {
+            margin-bottom: 15px;
+        }
+
+        .company {
+            font-size: 20px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .job-title {
+            font-size: 16px;
+            color: #667eea;
+            font-weight: 600;
+            margin: 5px 0;
+        }
+
+        .job-date {
+            font-size: 13px;
+            color: #888;
+            font-style: italic;
+        }
+
+        .project-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #444;
+            margin: 20px 0 12px 0;
+            padding-left: 15px;
+            border-left: 3px solid #667eea;
+        }
+
+        .responsibilities {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .responsibilities li {
+            padding-left: 30px;
+            margin-bottom: 10px;
+            position: relative;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .responsibilities li::before {
+            content: "▹";
+            position: absolute;
+            left: 10px;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .tech-stack {
+            background: #f8f9ff;
+            padding: 12px 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+            font-size: 13px;
+            color: #666;
+            border-left: 3px solid #667eea;
+        }
+
+        .tech-stack strong {
+            color: #667eea;
+        }
+
+        .education-item, .language-item {
+            margin-bottom: 20px;
+        }
+
+        .education-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .education-degree {
+            font-size: 14px;
+            color: #667eea;
+            font-weight: 600;
+            margin: 3px 0;
+        }
+
+        .education-date {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .skills-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .skill-category {
+            background: #f8f9ff;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+
+        .skill-category strong {
+            color: #667eea;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .skill-category span {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .language-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .language-name {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .language-level {
+            color: #667eea;
+            font-size: 14px;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+            .header {
+                background: #667eea !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 0;
+            }
+            .header, .content {
+                padding: 30px 25px;
+            }
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Victor Muniz</h1>
+            <div class="contact-info">
+                <div class="contact-item">Rio de Janeiro, RJ, Brasil</div>
+                <div class="contact-item">+55 21 99185-6227</div>
+                <div class="contact-item"><a href="mailto:victorcmuniz@gmail.com">victorcmuniz@gmail.com</a></div>
+                <div class="contact-item"><a href="https://www.linkedin.com/in/victorcmuniz/" target="_blank">linkedin.com/in/victorcmuniz</a></div>
+                <div class="contact-item"><a href="https://github.com/vcmuniz" target="_blank">github.com/vcmuniz</a></div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Sobre Mim</h2>
+                <p class="about">
+                    Sou um desenvolvedor full-stack sênior com vasta experiência no desenvolvimento e implementação de aplicações web complexas. Especializado em Node.js, Java Spring e React, possuo sólidas habilidades tanto em desenvolvimento front-end quanto back-end. Meus pontos fortes incluem arquitetura e implementação de soluções web altamente escaláveis, gerenciamento eficiente de grandes volumes de dados e garantia de transações seguras. Sou especialista em criar soluções eficazes e personalizadas para diversas necessidades de negócio, tendo colaborado com sucesso em projetos de telecom, indústria e sistemas corporativos.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Experiência Recente</h2>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="company">VCM SOFT</div>
+                        <div class="job-title">Desenvolvedor Fullstack Sênior</div>
+                        <div class="job-date">JAN 2025 - PRESENTE</div>
+                    </div>
+
+                    <div class="project-title">Projetos Diversos - Soluções personalizadas para clientes de múltiplos setores</div>
+                    <ul class="responsibilities">
+                        <li>Arquitetei e implementei soluções backend completas usando Node.js (Express), Java Spring Boot e Python, garantindo performance robusta e escalabilidade.</li>
+                        <li>Apliquei princípios SOLID e programação ortogonal para criar código modular, manutenível e de alta qualidade.</li>
+                        <li>Desenvolvi interfaces front-end responsivas e modernas utilizando ReactJS e aplicações móveis com Flutter.</li>
+                        <li>Projetei e implementei sistemas de mensageria com Kafka e RabbitMQ para processamento assíncrono de alta performance.</li>
+                        <li>Gerenciei armazenamento de dados com PostgreSQL, MongoDB e MySQL para tratamento eficiente de grandes volumes de dados.</li>
+                        <li>Configurei observabilidade completa com Prometheus, Loki e Grafana para monitoramento em tempo real.</li>
+                        <li>Criei documentação técnica abrangente de APIs e sistemas para manutenção e escalabilidade futura.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <strong>Tecnologias:</strong> Node.js, Express, Java Spring Boot, Python, ReactJS, Flutter, MongoDB, PostgreSQL, MySQL, Kafka, RabbitMQ, Prometheus, Grafana, Loki.
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="company">PHONE2BUSINESS</div>
+                        <div class="job-title">Analista de Sistema e Telecomunicação IP</div>
+                        <div class="job-date">MAI 2010 - DEZ 2024</div>
+                    </div>
+
+                    <div class="project-title">Plataforma de Gestão de Telefonia - Sistema completo de gerenciamento de telecom</div>
+                    <ul class="responsibilities">
+                        <li>Reestruturei e implementei toda a arquitetura backend usando Node.js (Express), Socket.io para comunicação em tempo real, e Spring Boot para serviços críticos.</li>
+                        <li>Desenvolvi agentes e softwares de call center em C# para aplicações desktop, integrando com o sistema de telefonia.</li>
+                        <li>Realizei manutenção e desenvolvimento de scripts em C e Lua para customização e otimização do Asterisk PBX.</li>
+                        <li>Desenvolvi e mantive APIs RESTful robustas garantindo alta disponibilidade e performance.</li>
+                        <li>Criei interfaces front-end utilizando ReactJS e aplicações móveis com React Native.</li>
+                        <li>Escrevi testes automatizados abrangentes usando TDD com Jest para garantir qualidade e confiabilidade do código.</li>
+                        <li>Participei de sessões de planejamento e refinamento de tickets em metodologia ágil.</li>
+                        <li>Realizei onboarding e mentoria de novos membros da equipe em boas práticas de desenvolvimento.</li>
+                    </ul>
+
+                    <div class="project-title">Runtask - Plataforma integrada de gestão empresarial</div>
+                    <ul class="responsibilities">
+                        <li>Arquitetei e implementei toda a solução backend usando Node.js garantindo escalabilidade e performance.</li>
+                        <li>Desenvolvi interface web moderna e responsiva com Next.js para desktop e navegadores.</li>
+                        <li>Criei aplicativos móveis multiplataforma usando Flutter para iOS e Android.</li>
+                        <li>Implementei sistema de CRM com funil de vendas personalizável e análise de métricas de conversão.</li>
+                        <li>Desenvolvi sistema de atendimento ao cliente multicanal substituindo webmail tradicional.</li>
+                        <li>Criei módulo de automação de processos e fluxos de trabalho para eliminar gargalos operacionais.</li>
+                        <li>Implementei sistema de gerenciamento de projetos com acompanhamento em tempo real.</li>
+                        <li>Desenvolvi ferramenta de gamificação (Taskcoin) para motivar equipes através de recompensas por tarefas concluídas.</li>
+                        <li>Criei chatbot com IA para atendimento automatizado e personalizado em escala.</li>
+                        <li>Desenvolvi Dynamic Studio, plataforma no-code para criação de aplicativos personalizados sem programação.</li>
+                        <li>Implementei integrações com Meta, WhatsApp, Messenger, Facebook, Instagram, Shopify, VTEX, Google Cloud e AWS.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <strong>Tecnologias:</strong> Node.js, Express, Next.js, Flutter, ReactJS, Socket.io, Spring Boot, Spring Batch, Spring Data, Spring Security, AngularJS, React Native, AWS, Google Cloud, Docker, CI/CD, Prometheus, Grafana, Loki.
+                    </div>
+
+                    <div class="project-title">Sistema de Rastreamento de Entregas - Monitoramento em tempo real de transportadoras</div>
+                    <ul class="responsibilities">
+                        <li>Implementei processamento em lote usando Spring Batch para consultas periódicas de status.</li>
+                        <li>Desenvolvi crawlers robustos com Puppeteer para extração automatizada de dados de transportadoras que não disponibilizavam APIs.</li>
+                        <li>Utilizei Spring Data para persistência eficiente e Spring Security para garantir autenticação e autorização.</li>
+                        <li>Configurei pipeline de CI/CD em AWS e Google Cloud para deployment contínuo.</li>
+                        <li>Estabeleci monitoramento e observabilidade com Prometheus, Loki e Grafana.</li>
+                        <li>Mantive e modernizei sistemas legados em PHP, C#, Delphi e Python, garantindo continuidade dos serviços.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <strong>Tecnologias:</strong> Spring Boot, Spring Batch, Spring Data, Spring Security, Puppeteer, Kafka, ReactJS, AWS, Google Cloud, Docker, CI/CD, Prometheus, Grafana, Loki.
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="company">PSA PEUGEOT CITROËN</div>
+                        <div class="job-title">Técnico de Sistemas de Fabricação</div>
+                        <div class="job-date">DEZ 2008 - ABR 2010</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>Desenvolvi sistema gerencial interno para linha de produção de motores, otimizando processos de fabricação.</li>
+                        <li>Implementei soluções em PHP, MySQL e Java para sistemas de controle de qualidade.</li>
+                        <li>Criei integrações entre diferentes setores de produção através de soluções tecnológicas, melhorando a comunicação interdepartamental.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <strong>Tecnologias:</strong> PHP, MySQL, Java.
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div class="company">INNOVUS SISTEMAS ELETRÔNICOS</div>
+                        <div class="job-title">Técnico de Informática</div>
+                        <div class="job-date">FEV 2005 - NOV 2008</div>
+                    </div>
+                    <ul class="responsibilities">
+                        <li>Desenvolvi sistemas para servidores PBXIP, contribuindo para soluções de telefonia IP.</li>
+                        <li>Criei aplicações web usando PHP e MySQL.</li>
+                        <li>Forneci suporte técnico e manutenção de infraestrutura de TI.</li>
+                    </ul>
+                    <div class="tech-stack">
+                        <strong>Tecnologias:</strong> PHP, MySQL.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Formação</h2>
+                <div class="education-item">
+                    <div class="education-title">UniFOA, Rio de Janeiro</div>
+                    <div class="education-degree">Bacharel em Sistemas de Informação</div>
+                    <div class="education-date">JAN 2005 - DEZ 2009</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Idiomas</h2>
+                <div class="language-item">
+                    <span class="language-name">Português [BR]</span>
+                    <span class="language-level">Nativo</span>
+                </div>
+                <div class="language-item">
+                    <span class="language-name">Inglês</span>
+                    <span class="language-level">Intermediário</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Habilidades | Programação</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <strong>Linguagens:</strong>
+                        <span>Node.js | Java | PHP | Python | TypeScript | JavaScript ES6</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>Frontend:</strong>
+                        <span>React | React Native | Flutter | Next.js | AngularJS</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>Backend & Frameworks:</strong>
+                        <span>Express | Fastify | Spring Boot | Spring Batch | Spring Data | Spring Security | Laravel</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>ORM & Testes:</strong>
+                        <span>Sequelize | TypeORM | Prisma | Hibernate | Jest | Mocha | JUnit | TDD</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>Banco de Dados:</strong>
+                        <span>PostgreSQL | MySQL | MongoDB | Redis</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>Message Brokers & Comunicação:</strong>
+                        <span>Kafka | RabbitMQ | MQTT | Socket.io | REST APIs | WebSockets</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>DevOps & Cloud:</strong>
+                        <span>Docker | Kubernetes | CI/CD | Git | AWS | Google Cloud</span>
+                    </div>
+                    <div class="skill-category">
+                        <strong>Observabilidade:</strong>
+                        <span>Prometheus | Grafana | Loki</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
